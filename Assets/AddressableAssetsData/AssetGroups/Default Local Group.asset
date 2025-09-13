@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Default Local Group
+  m_EditorClassIdentifier: 
+  m_GroupName: Default Local Group
+  m_GUID: 3f0bd6658079c7e4c80505834a3c82af
+  m_SerializeEntries:
+  - m_GUID: 102f1304d1beac14ca597c277144552b
+    m_Address: FinishLevelView
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - view
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5d66527f32073e9469d9901065d36c20
+    m_Address: core_gameplay_level_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - config
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 627dfaca194c2e44bbab93ba75f137c8
+    m_Address: boat_test
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6a0667a5115a04440acb9a01d844aa5a
+    m_Address: LoadingView
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - view
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6e770a736398a5746b5d2d994a2e3713
+    m_Address: core_gameplay_scene
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - scene
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 71e44ebb657da9c4b993ddad6efbf323
+    m_Address: MetaUI
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 84461ea4881325841a71606edc02291e
+    m_Address: meta_gameplay_scene
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - scene
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 98559c2f75e481947a53321ca18d5a3d
+    m_Address: BootstrapUI
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b2ccee2f5c12bab4b9d02105b6745f85
+    m_Address: bootstrap_scene
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - scene
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ccb0c6d6bd505304c99580ce4a2cf22c
+    m_Address: CoreUI
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e50ef3d023c6943468b7c729dd19ffd7
+    m_Address: UIRootView
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - view
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f852c2dc3f27ff344b4012b6dffb32f5
+    m_Address: game_config
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - config
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f9d215a04a4ad8a43bf8f1ae2593c6fa
+    m_Address: TimerView
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - view
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 13bd685df8d1606458cc0e417ea140ee, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: bf0df377d6709b240b75e342f3962028, type: 2}
+    - {fileID: 11400000, guid: fe5c789ff126acf42a6e82616c004e5f, type: 2}

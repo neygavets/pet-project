@@ -1,0 +1,23 @@
+﻿using Game.Core;
+using UnityEngine;
+
+namespace Game.Domain.UI.Views
+{
+    public class #SCRIPTNAME# : MonoBehaviour, IView
+    {
+        public void Hide ()
+        {
+
+        }
+
+        public void Setup ()
+        {
+
+        }
+
+        public void Show ()
+        {
+
+        }
+    }
+}

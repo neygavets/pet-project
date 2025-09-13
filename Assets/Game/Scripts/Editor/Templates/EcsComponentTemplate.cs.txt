@@ -1,0 +1,11 @@
+﻿using System;
+using UnityEngine;
+
+namespace Game.Domain.Gameplay
+{
+    [Serializable]
+    public struct #SCRIPTNAME#
+    {
+        
+    }
+}

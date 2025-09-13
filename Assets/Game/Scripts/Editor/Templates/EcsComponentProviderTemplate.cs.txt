@@ -1,0 +1,6 @@
+﻿using Voody.UniLeo.Lite;
+
+namespace Game.Domain.Gameplay
+{
+    public sealed class #SCRIPTNAME# : MonoProvider<COMPONENT_TYPE> { }
+}
